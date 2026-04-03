@@ -1,0 +1,91 @@
+// Online C compiler to run C program online
+#include <stdio.h>
+
+int main() {
+    int arr[] = {11,22,33,44,55};
+    int len = sizeof(arr)/sizeof(arr[0]);
+    // printf("%d",sizeof(arr[0]));
+    // printf("%d",sizeof(arr)/sizeof(arr[0]));
+    
+    // How to get index-wise address of an Array
+    printf("\n%x",arr);
+    printf("\n%x",arr+1);
+    printf("\n%x",arr+2);
+    printf("\n%x",arr+3);
+    printf("\n%x",arr+4);
+    
+    // How to get index-wise value of an Array
+    printf("\n%d",*(arr));
+    printf("\n%d",*(arr+1));
+    printf("\n%d",*(arr+2));
+    printf("\n%d",*(arr+3));
+    printf("\n%d",*(arr+4));
+    
+    // printf("\n%d",arr[0]);
+    // for(int c=0;c<len;c++){
+    //     printf("\n%d",arr[c]);
+    // }
+    return 0;
+}
+--------------------------------
+
+// Online C compiler to run C program online
+#include <stdio.h>
+
+int main() {
+    int arr[3][3] = {
+        {1,3,4},
+        {2,4,5},
+        {3,4,1},
+    };
+   
+    
+    printf("\n%x",arr[0]);
+    printf("\n%x",arr[0][2]);
+    printf("\n%x",arr[1]);
+    printf("\n%x",arr[1][2]);
+    printf("\n%x",arr[2]);
+    printf("\n%x",arr[2][2]);
+    // for(int c=0;c<len;c++){
+    //     printf("\n%d",arr[c]);
+    // }
+    return 0;
+}
+------------------------------
+
+// Online C compiler to run C program online
+#include <stdio.h>
+
+int main() {
+    int arr[3][3] = {
+        {1,3,4},
+        {2,4,5},
+        {3,4,1},
+    };
+    
+    int inp, tot=0;
+    char ch;
+    
+    while(1){
+        printf("Enter the column number <3: ");
+        scanf("%d",&inp);
+        
+        for(int r=0;r<3;r++){
+            tot = tot + arr[r][inp];
+            // printf("\n%x",arr[r][2]);
+        }
+        printf("\nTotal: %d",tot);
+        tot = 0;
+        fflush(stdin);
+        
+        printf("\nPress y to continue: ");
+        ch = getchar();
+        
+        if((ch=='y')||(ch=='Y'))
+            continue;
+        else
+            break;
+    }
+    return 0;
+}
+----------------------------------

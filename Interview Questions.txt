@@ -1,0 +1,100 @@
+C-program
+--------------
+1.What is C-program?
+2.Why C is called mother language?
+3.What means return 0?
+4.What is operator?types of operator.
+5.How do we recognize a header files?
+6.What means #include?
+7.What is #include?
+8.Full form of <stdio.h>
+9.(),{},[] - Full form
+10.int main() should have a return type(T/F).
+11.What means void?
+12.What is escape sequence,Boolean,keyword,format specifier,bitwise operator.?
+13.Difference between if-else & switch-case.
+14.How many types of If condition statement?
+15.What is Loop ? why Loop is used in any programming language?
+16.print your name five times.
+17.Diffrence between While and do-while loop?
+18.When we are using if else-if?
+19.How many Datatypes are present in C?
+20.How to store a negative integer in C.?
+21.How to take a number input through keyboard?
+22.What means Boolean?
+23.How to break a running Loop?
+24.Diffrence between ' ' & " " ?
+25.Example of any float value?
+26.How many bytes take int,char , flaot, double datatype?
+27.What is & and &&?
+28.What is if else ladder?
+29.What is Function? What is Parameter and argument?What is Formal parameter and Actuel parameter?
+30.How to create a Structure variable?
+31.create a program in c, "if user input 1 print 'indra', input 2 print 'Priya' , input 3 print 'Rahul'".
+32.Print 98,97,96 using Loop.
+33.Print 99 to 0 using Loop.
+34.What is Sizeof() operator?
+35.What is clrscr() and getch()?
+36.How many types of Programing language?
+37.what is the starting index of any Array ?and last index.
+38.What is Const keyword?
+39.Why C is called Mid-level programing language?
+40.What is the vale of (x++ + --y) when x=3,y=0?
+41.What is pointer?
+42.What is void main(void)?
+43.Diffrence between for and while loop?
+44.How many types of functions?What is function?
+45.When we are using <math.h>?
+46.what is the diffrence between ++i and i++?
+47.what will be the output of that following code?
+	for(int i=1;i<=5;++i){
+		printf("%d",i);
+		}
+48.What will be the output(do it on paper pen)
+	i)if j=5,k=3,i=9,m=5
+		++i + --k + m-- + --j + i-- + k++ - --m + k-- ;  (ans: 33)
+49.take an array and sort in Asscending order.
+50.2D matrix addition and multiplication.
+51.Reverse a number.
+52.Reverse a Name.
+53.Enter any number and turn into a single digit(with add) for example num =322 ,final res=7
+54.Find the error-->  :      for(int i,i<=5;i++)
+55.Which type of function is it? int indra( );
+56.Print sum of Odd numbers.
+57.Why C is Language?
+58.What type of Lang is C?High/Low/Mid
+59.Why Double?
+61.== and != diffrence?
+62.&& and ||   diffrence.
+63.Diffrence between == and === ?
+64.What is void *ptr?(void pointer) and NULL pointer and pointer to pointer?
+65.Two numbers Swapping.
+66.Print sum of even numbers.
+67. How to create a structure variable.?
+68.Example of Infinite Loop.
+69.What will happen if we are not write {} in for loop?
+70.why we use pointer in DMA?
+71.diffrence between %g and %f.
+72.what will be the output
+for(int i=1;i<=5;i++){
+	printf("%d\n",i);
+	printf("Rahul\n");
+}
+73.full form of <conio.h>
+
+
+
+Loop?why use
+for loop while loop diffs
+when we use if else if
+Logical OR logical AND
+Q.)What is Callby value & call by reference?
+What was the limitations of call by value?
+adv of using function
+predefined function
+array
+scanf print f
+variable
+how many datatypes
+
+malloc diffs calloc
